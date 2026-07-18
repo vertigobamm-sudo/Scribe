@@ -1,0 +1,18 @@
+What I want you to do
+1: completely port the app you just cloned into a 100% pure native kotlin app, build able through eas command
+2: generate the entire standard Android Gradle project structure so EAS can build it. Specifically:
+Translate the app's logic into Kotlin and Android XML layouts.
+4: Generate the necessary native build files, including settings.gradle, the root-level build.gradle, the app/build.gradle, the gradlew wrapper script, and the AndroidManifest.xml.
+Place the Kotlin files in the correct standard paths (e.g., app/src/main/java/com/scribe/) and layouts in app/src/main/res/layout/.
+Generate an eas.json file configured for a pure native Android project. Include a build profile that sets android.buildType to "apk" and android.gradleCommand to ":app:assembleRelease" so EAS knows how to compile the .apk.
+
+I had already linked the expo account through token.
+
+Also, when porting, make sure to follow this workflow 
+1: first go through every function and features of the current app without missing anything and compile the full list in separate file for you to reference
+2: Strategize the best and optimized way to implement these in kotlin
+3: make sure every features and functions that the app currently have (some working properly and some aren't working properly because the limitations of the react native. The reason I want to port it into kotlin) are now working in the new app, don't just copy the old app, improve where you can and optimize where it can be, remove things that are now unnecessary. Make sure smart enter, cursor tracking, shortcut bars, auto inserts pairs of questions marks and brackets etc etc, everything is working in new app
+4: go through everything one by one, so you don't make any mistakes. Permissions, features etc
+5: make sure the structure is solid, nothing is clashing with each other.
+6: after completing, compare the app with previous app, to see if you missed anything
+7: after validating, give me the command to build the app using the shell inside replit app

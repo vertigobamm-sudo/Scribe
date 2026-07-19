@@ -4,6 +4,11 @@
     "slug": "scribe-android",
     "android": {
       "package": "com.primaloptima.scribe"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "10c34d57-2a02-46fb-9aeb-dc789f55f612"
+      }
     }
   }
 }

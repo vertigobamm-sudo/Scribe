@@ -1,0 +1,13 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# Gradle wrapper JAR (generated at build time by EAS YAML or `gradle wrapper`)
+gradle/wrapper/gradle-wrapper.jar
+gradlew.bat

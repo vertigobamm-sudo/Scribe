@@ -1,0 +1,1 @@
+- [Scribe Android Port](scribe-android-port.md) — pure-Kotlin native Android app ported from Expo/RN; EAS custom YAML build; full file inventory and open items.

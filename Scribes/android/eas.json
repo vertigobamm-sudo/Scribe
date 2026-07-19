@@ -1,0 +1,17 @@
+{
+  "cli": {
+    "version": ">= 20.5.1"
+  },
+  "build": {
+    "release": {
+      "android": {
+        "config": ".eas/build/release.yml"
+      }
+    },
+    "debug": {
+      "android": {
+        "config": ".eas/build/release.yml"
+      }
+    }
+  }
+}

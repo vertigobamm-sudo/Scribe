@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Scribe",
+    "slug": "scribe-android",
+    "android": {
+      "package": "com.primaloptima.scribe"
+    }
+  }
+}
